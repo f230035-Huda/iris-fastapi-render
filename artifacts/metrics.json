@@ -1,0 +1,5 @@
+{
+    "accuracy": 0.9,
+    "training_samples": 120,
+    "testing_samples": 30
+}
